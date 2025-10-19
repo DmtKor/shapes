@@ -14,7 +14,7 @@ setup(
   description='Library for calculating shapes area.',
   long_description=readme(),
   long_description_content_type='text/markdown',
-  url='',
+  url='https://github.com/DmtKor/shapes',
   packages=find_packages(),
   install_requires=[],
   classifiers=[
@@ -24,7 +24,7 @@ setup(
   ],
   keywords='shapes circle triangle area ',
   project_urls={
-    'GitHub': '' # TODO
+    'GitHub': 'https://github.com/DmtKor/shapes' 
   },
   python_requires='>=3.13.3'
 )
